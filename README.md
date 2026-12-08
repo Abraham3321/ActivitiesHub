@@ -46,14 +46,8 @@ npm run dev
 Other commands (build, tests, EF migrations, OpenAPI regeneration) are listed
 in the READMEs above and in [`CLAUDE.md`](CLAUDE.md).
 
-## Procedencia y validación de parcial02entrega
+## Requisitos
 
-Código importado de https://github.com/basaar24/ActivitiesHub/tree/parcial02,
-commit 050d297a9dc74abcb665afe6f50d0cf185ecf0c6. Se conserva la estructura
-original. Se adaptaron las pruebas de controladores a MediatR y la consulta de
-un evento inexistente para devolver HTTP 404.
-
-Requisitos: .NET 10 y Node.js 22.22.1 o posterior. Antes de iniciar la API HTTPS,
-ejecutar `dotnet dev-certs https --trust`. Instalar el frontend con `npm ci`.
-Las altas, ediciones y bajas de la interfaz se mantienen en memoria, como en
-el original; la API dispone de endpoints CRUD persistentes independientes.
+.NET 10 y Node.js 22.22.1 o posterior. Antes de iniciar la API HTTPS, ejecutar
+`dotnet dev-certs https --trust`. Instalar el frontend con `npm ci`. La URL de la
+API se configura en `web/.env.development`.
